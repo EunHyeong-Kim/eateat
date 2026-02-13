@@ -52,7 +52,7 @@ export default function LocationInput({ onLocationSet }: LocationInputProps) {
         setTimeout(() => setShaking(false), 400);
         setTimeout(() => setShowHint(false), 3000);
       }
-    } catch (error) {
+    } catch {
       // 검증 API 오류 시에도 안내 메시지 표시
       setHintMessage(
         "위치를 확인하는 중 오류가 발생했습니다. 다시 시도해주세요."
